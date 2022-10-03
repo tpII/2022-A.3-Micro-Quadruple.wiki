@@ -1,4 +1,4 @@
-# Welcome to the 2022-A.3-Micro-Quadruple wiki!
+# Bienvenidos a la Wiki del proyecto 2022-A.3-Micro-Quadruple!
 
 ## Semana del 15 de Agosto:
 Investigación exhaustiva para recolectar la mayor cantidad de información sobre cuadrúpedos. <br>
