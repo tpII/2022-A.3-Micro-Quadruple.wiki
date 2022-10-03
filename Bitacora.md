@@ -1,1 +1,34 @@
 # Welcome to the 2022-A.3-Micro-Quadruple wiki!
+
+## Semana del 15 de Agosto:
+Investigación exhaustiva para recolectar la mayor cantidad de información sobre cuadrúpedos. <br>
+Nos centramos en entender la matemática que hay por detrás de mover un “brazo” de 2 articulaciones con los 3 grados de libertad para entender el movimiento de cada pata del futuro robot. <br>
+Encontramos la siguiente lista de reproducción: https://www.youtube.com/playlist?list=PLIBwx_4D3aVq0rMrt4JK8yvKGQIKRZHKu  <br>
+la cual nos sirvió de base para entender conceptos de robótica, matrices de rotación, de transormación y cinemática directa. <br>
+
+Organizamos la información dentro del drive, armamos una carpeta con papers y comenzamos a resumirlos. <br>
+Debatimos sobre cómo funciona la cinemática inversa, y en dónde puede usarse IA u otros algoritmos para el movimiento del robot. <br>
+Investigamos formas de alimentar y coordinar 12 servos para armar la lista de materiales. <br>
+Investigamos sobre la lista de materiales y definimos el microcontrolador, los servos y los componentes electrónicos extras a utilizar. <br>
+
+Encontramos un repositorio con código que podríamos llegar a usar para agilizar cálculos en el cuadrúpedo: <br> https://github.com/vertueux/quadruped_kinematics
+
+## Semana del 22 y 29 de Agosto
+Continuamos investigación, lectura de papers. <br>
+Comenzamos la redacción del plan de proyecto. <br>
+Armamos grupo de slack, y configuramos repo de github. <br>
+Acordamos con Alan temas varios del proyecto. <br>
+
+## Septiembre
+Se continuo el análisis y se plantearon las diversas formas de mover al robot. <br>
+Se decidió utilizar **cinemática inversa** tomando de referencia 3 grados de libertad por cada pata. <br>
+Se decidieron los elementos a utilizar para la realización del robot. <br>
+Se planteo la creación de la interfaz con React <br>
+Se planteo el calculo de los movimientos en el propio microcontrolador. <br>
+
+## Octubre
+Se obtuvieron las partes físicas que componen al cuadrúpedo. <br>
+Se comenzaron a plantear esquemas de código. <br>
+
+
+
