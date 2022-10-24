@@ -26,9 +26,19 @@ Se decidieron los elementos a utilizar para la realización del robot. <br>
 Se planteo la creación de la interfaz con React <br>
 Se planteo el calculo de los movimientos en el propio microcontrolador. <br>
 
-## Octubre
+## Inicio de Octubre
 Se obtuvieron las partes físicas que componen al cuadrúpedo. <br>
 Se comenzaron a plantear esquemas de código. <br>
 
+## Semana del 17 de Octubre
+Se Realizo mas analisis para la aplicacion de matrices como posibilidad de movimiento. <br>
+Se desarrollo el Front-End en React, teniendo varios botones que implementaran movimiento a futuro. <br>
+
+## Semana del 24 de Octubre
+Se realizo un analisis geometrico para el movimiento. <br>
+Se creo un simple modelo en Tinkercad para validar informacion relacionada al movimiento. <br>
+Se modelo en Geogebra una representacion de las limitaciones fisicas de los servomotores. <br>
+Se desarrollo un programa en Matlab que realiza la implementacion de Cinematica Inversa mediante el Modelo Geometrico. <br>
+Se modelo en Javascript variantes del programa de Matlab, referido a otro analisis geometrico. <br>
 
 
