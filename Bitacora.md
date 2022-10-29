@@ -41,4 +41,16 @@ Se modelo en Geogebra una representacion de las limitaciones fisicas de los serv
 Se desarrollo un programa en Matlab que realiza la implementacion de Cinematica Inversa mediante el Modelo Geometrico. <br>
 Se modelo en Javascript variantes del programa de Matlab, referido a otro analisis geometrico. <br>
 
+## Inicio de Noviembre
+Se modifico la libreria servo.h para permitir mover el servomotor 180 grados. Por defecto la libreria los limita a 90 grados. <br>
+```C#
+#define DEFAULT_MIN_PULSE_WIDTH      500 // uncalibrated default, the shortest duty cycle sent to a servo
+#define DEFAULT_MAX_PULSE_WIDTH      2500 // uncalibrated default, the longest duty cycle sent to a servo 
+#define DEFAULT_NEUTRAL_PULSE_WIDTH  1500 // default duty cycle when servo is attached
+#define REFRESH_INTERVAL            20000 // classic default period to refresh servos in microseconds 
+#define MAX_SERVOS                      9 // D0-D8
+```
+
+
+
 
