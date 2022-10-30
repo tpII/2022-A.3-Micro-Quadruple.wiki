@@ -50,7 +50,9 @@ Se modifico la libreria servo.h para permitir mover el servomotor 180 grados. Po
 #define REFRESH_INTERVAL            20000 // classic default period to refresh servos in microseconds 
 #define MAX_SERVOS                      9 // D0-D8
 ```
-
+- Se investigó de calibración de servos, uso de PCA9685
+- Se ensambló el robot con el controlador de servos
+- Se realizó una prueba de servidores
 
 
 
