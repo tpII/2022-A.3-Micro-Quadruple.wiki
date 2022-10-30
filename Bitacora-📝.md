@@ -53,6 +53,7 @@ Se modifico la libreria servo.h para permitir mover el servomotor 180 grados. Po
 - Se investigó de calibración de servos, uso de PCA9685
 - Se ensambló el robot con el controlador de servos
 - Se realizó una prueba de servidores
+- _"You are connected!"_ - Se puso el ESP8266 como Access Point!
 
 
 
