@@ -54,6 +54,8 @@ Se modifico la libreria servo.h para permitir mover el servomotor 180 grados. Po
 - Se ensambló el robot con el controlador de servos
 - Se realizó una prueba de servidores
 - _"You are connected!"_ - Se puso el ESP8266 como Access Point!
+- Se realizo la aplicacion de Cinematica Inversa segun el planteo geometrico para la pata delantera derecha
+
 
 
 
