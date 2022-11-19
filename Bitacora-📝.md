@@ -56,6 +56,15 @@ Se modifico la libreria servo.h para permitir mover el servomotor 180 grados. Po
 - _"You are connected!"_ - Se puso el ESP8266 como Access Point!
 - Se realizo la aplicacion de Cinematica Inversa segun el planteo geometrico para la pata delantera derecha
 
+## Noviembre
+- Se comenzó a configurar el modulo service en el front para hacer request, y a su vez se agreo un toast con un mensaje en base a la response de la request del back. Para instalar las librerias necesarias se deben correr los siguientes comandos
+```
+npm install axios@0.24.0
+npm install primereact --save
+npm install primeicons --save
+npm install react-transition-group --save
+```
+
 
 
 
