@@ -63,7 +63,8 @@ npm install axios@0.24.0
 npm install primereact --save
 npm install primeicons --save
 npm install react-transition-group --save
-```
+npm install classnames
+``` 
 
 
 
