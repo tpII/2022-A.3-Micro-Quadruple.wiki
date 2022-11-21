@@ -65,7 +65,7 @@ npm install primeicons --save
 npm install react-transition-group --save
 npm install classnames
 ``` 
-
+Para mas info sobre como utilizar el Toast: https://dev.to/zhectorsm/how-to-use-toast-component-with-primereact-34e8
 
 
 
