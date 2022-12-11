@@ -69,11 +69,11 @@ Para mas info sobre como utilizar el Toast: https://dev.to/zhectorsm/how-to-use-
 
 ## Diciembre
 
-Se finalizo el planteo de la cinematica inversa en una pata.
-Se procedio a testear exhaustivamente el movimiento de una pata (3 servos)
-Se plantearon las igualdades de movimiento entre patas
-Se realizo la cinematica inversa en todas las patas
-Se consigio que el robot camine utilizando cinematica inversa
+Se finalizo el planteo de la cinematica inversa en una pata. <br>
+Se procedio a testear exhaustivamente el movimiento de una pata (3 servos). <br>
+Se plantearon las igualdades de movimiento entre patas. <br>
+Se realizo la cinematica inversa en todas las patas. <br>
+Se consigio que el robot camine utilizando cinematica inversa. <br>
 
 
 
